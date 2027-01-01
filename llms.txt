@@ -1,0 +1,39 @@
+# 邻网 LanNear
+
+> 一款克制、以证据为先的 Android 工具：看清当前局域网，也看清身边的无线设备。
+> A calm, evidence-first Android tool for seeing what is on your local network and around you.
+
+Official site: https://lannear.fenghongtech.cn/zh/
+English: https://lannear.fenghongtech.cn/en/
+Download: https://lannear.fenghongtech.cn/zh/download/ / https://lannear.fenghongtech.cn/en/download/
+Contact: support@fenghongtech.cn
+
+## 产品事实 / Product facts
+- App: 邻网 LanNear (com.bjfhkj.mobilescanner), Android 10+
+- Built-in fingerprint library: 26129 clues in 14 packs (bundled with the app).
+
+## 页面 / Pages
+- [邻网 LanNear — 先看清，再安心](https://lannear.fenghongtech.cn/zh/): 入住前先查一查：同网有没有摄像头与陌生设备，身边有哪些蓝牙与 Wi-Fi 信号，再用磁场探测贴近表面做一次辅助排查。
+- [LanNear — Look closer. Rest easier.](https://lannear.fenghongtech.cn/en/): Check the Wi-Fi for cameras and devices, find nearby Bluetooth and Wi-Fi signals, and use the magnetometer as a close-range clue — before you settle into a room.
+- [功能 — 三种仪器，一次清醒的排查](https://lannear.fenghongtech.cn/zh/features/): 网络扫描与证据化识别、近场发现与走动定位、磁场探测与明确的边界说明。
+- [Features — Three instruments for one calm check](https://lannear.fenghongtech.cn/en/features/): Network scan with evidence-based identification, near-field discovery with radar and walking localisation, and a magnetic-field detector with clear boundaries.
+- [使用指南 — 三个场景，一次从容的隐私排查](https://lannear.fenghongtech.cn/zh/guide/): 从入住酒店民宿、家庭网络体检到寻找身边设备，手把手说明邻网怎么用、权限为什么需要、结果该怎么读。
+- [How to use LanNear — A calm privacy check in three scenarios](https://lannear.fenghongtech.cn/en/guide/): Step-by-step guidance for checking a hotel or rental room, auditing your home network, and finding nearby wireless devices with LanNear.
+- [隐私与边界 — 邻网能做什么、不能做什么](https://lannear.fenghongtech.cn/zh/trust/): 不注册、不尝试密码、不扫描公网。了解邻网能查什么、不会承诺什么，以及识别依据与置信度如何工作。
+- [Privacy and boundaries — What LanNear can and cannot do](https://lannear.fenghongtech.cn/en/trust/): No account, no password attempts, no public-internet scanning. Read what LanNear can check, what it cannot promise, and how identification evidence works.
+- [下载邻网 LanNear Android 版](https://lannear.fenghongtech.cn/zh/download/): 下载官方签名的邻网 Android 安装包，公布版本、体积与 SHA-256；支持 Android 10 及以上。
+- [Download LanNear for Android](https://lannear.fenghongtech.cn/en/download/): Download the official LanNear Android APK. Version, size and SHA-256 checksum published; Android 10 or later.
+- [关于邻网 — 让局域网变得可读](https://lannear.fenghongtech.cn/zh/about/): 邻网为什么存在、背后的原则，以及打造它的团队。
+- [About LanNear — Making the local network legible](https://lannear.fenghongtech.cn/en/about/): Why LanNear exists, the principles behind it, and the company that builds it.
+- [网站隐私政策](https://lannear.fenghongtech.cn/zh/legal/privacy/): 邻网官网如何处理信息：无账号、无表单、可选的无 Cookie 访问统计。
+- [Website Privacy Policy](https://lannear.fenghongtech.cn/en/legal/privacy/): How the LanNear website handles information: no accounts, no forms, optional cookieless analytics.
+- [用户协议](https://lannear.fenghongtech.cn/zh/legal/terms/): 使用邻网官网及下载 Android 应用的相关条款。
+- [Terms of Use](https://lannear.fenghongtech.cn/en/legal/terms/): Terms for using the LanNear website and downloading the Android app.
+- [App 隐私政策](https://lannear.fenghongtech.cn/zh/legal/app-privacy/): 邻网 Android 应用如何处理信息、申请权限以及第三方广告 SDK 说明。
+- [App Privacy Policy](https://lannear.fenghongtech.cn/en/legal/app-privacy/): How the LanNear Android app processes information, permissions and advertising SDKs.
+
+## 边界 / Boundaries
+- Local network only; no public-internet scanning, no password attempts, no exploits.
+- Does not promise to find every hidden camera; the magnetometer cannot identify a specific camera.
+- Scan results stay on the phone; no account and no cloud sync.
+

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lannear.fenghongtech.cn/sitemap.xml

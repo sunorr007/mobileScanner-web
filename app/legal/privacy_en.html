@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LanNear App Privacy Policy</title>
+<meta name="lannear-doc" content="privacy_en">
+<meta name="lannear-version" content="2027.01">
+<meta name="lannear-updated" content="2027-01-02">
+<meta name="lannear-effective" content="2027-01-02">
+<meta name="robots" content="noindex">
+<style>
+:root { color-scheme: light dark; --bg: #f8fbff; --surface: #ffffff; --fg: #0f2530; --muted: #5a7280; --border: #dbe7ee; --accent: #0ea5e9; --table-head: #eef7fc; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b141a; --surface: #101c24; --fg: #e6f1f6; --muted: #9fb3bd; --border: #20323b; --accent: #38bdf8; --table-head: #14232c; }
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--fg); }
+body {
+  margin: 0;
+  padding: 20px 20px calc(32px + env(safe-area-inset-bottom));
+  font-family: -apple-system, "Noto Sans CJK SC", "Source Han Sans SC", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-text-size-adjust: 100%;
+  word-break: break-word;
+}
+header { padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 22px; }
+h1, h2 { line-height: 1.4; }
+h1 { font-size: 24px; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 1.7em 0 .5em; }
+h2:first-of-type { margin-top: 0; }
+.docmeta { margin: 0; color: var(--muted); font-size: 12.5px; }
+p { margin: .65em 0; }
+ul { padding-left: 1.35em; margin: .65em 0; }
+li { margin: .4em 0; }
+a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+.intro { color: var(--muted); }
+.table-wrap { width: 100%; overflow-x: auto; margin: 14px 0; border: 1px solid var(--border); border-radius: 10px; }
+table { width: 100%; min-width: 660px; border-collapse: collapse; font-size: 13.5px; line-height: 1.65; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+th { background: var(--table-head); color: var(--muted); font-weight: 600; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+@media (max-width: 640px) {
+  .table-wrap { overflow: visible; border: 0; border-radius: 0; }
+  table { display: block; min-width: 0; border-collapse: separate; }
+  thead { display: none; }
+  tbody, tr, td { display: block; width: 100%; }
+  tr { margin-bottom: 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); overflow: hidden; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+  td:last-child { border-bottom: 0; }
+  td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
+}
+</style>
+</head>
+<body>
+<!-- Generated from MobileScanner-WEB/src/content/legal/app-*.ts. Do not edit by hand. -->
+<header>
+<h1>LanNear App Privacy Policy</h1>
+<p class="docmeta">Version 2027.01 · Last updated 2027-01-02 · Effective 2027-01-02</p>
+</header>
+<p class="intro">This policy applies to the LanNear Android app (the “App”) and explains how we handle information related to you when you use the App, as well as the rights you have. Please read it carefully before use.</p>
+<p class="intro">On first launch, we show a privacy notice and ask for your confirmation. Advertising and analytics SDKs are initialised only after you tap Agree. After consent, the App enables anonymous usage and crash reporting by default. You can view this policy at any time in Settings &gt; About.</p>
+<section>
+<h2>1. Information processed locally</h2>
+<p>1. Scan and discovery results: when you start a network scan, nearby discovery or location finding, the App processes network device information, signal strength, screen orientation and step data on your device to show device lists, identify device types and estimate relative position. These results are stored on your phone by default and are not uploaded to our servers.</p>
+<p>2. Settings and credentials: scan options, gateway usernames and passwords, and nearby settings are stored in the App’s private storage on your device and are used only to provide the corresponding features.</p>
+<p>3. Usage credits: to show your remaining credits and prevent them from being reset after clearing app data, the App stores the credit balance, initial grant records and usage records locally, keeps a copy in the App’s external storage on the device and attempts to include that copy in Android system auto backup. Auto backup is controlled by the system; we do not operate a server that stores this data.</p>
+</section>
+<section>
+<h2>2. Advertising services</h2>
+<p>The App contains splash ads and rewarded video ads. Advertising services are initialised only after you tap “Agree and continue” in the privacy notice. Ads are provided by the following third-party advertising SDKs:</p>
+<ul><li>Pangle (Beijing ByteDance Engine Network Technology Co., Ltd.): used for splash and rewarded video ads. It may collect device identifiers (such as Android ID, advertising identifiers or alternatives), device model and system information, network information, app information, and ad impression and click records for ad delivery, frequency control, anti-fraud and measurement.</li><li>GDT / Youlianghui (Shenzhen Tencent Computer System Co., Ltd.): used for splash and rewarded video ads. It may collect device identifiers, device and system information, network information, app information, and ad impression and click records for ad delivery, frequency control, anti-fraud and measurement.</li></ul>
+</section>
+<section>
+<h2>3. Anonymous usage and crash reporting</h2>
+<p>After you accept this policy, the App enables Umeng+ (Umeng) U-App analytics (9.9.10) and U-APM performance monitoring (2.1.0) by default. The Umeng SDK performs a pre-initialisation at app startup that does not collect data; actual collection starts only after you accept this policy.</p>
+<p>U-App is used to understand device compatibility and feature usage, and may process device model, system version and feature usage statistics. U-APM currently collects only Java crashes, native crashes and ANR information to identify and fix stability issues; launch time, page, network, memory, jank and other performance collection are disabled.</p>
+<p>Umeng processes this information on our behalf. Its privacy policy is available at <a href="https://www.umeng.com/page/policy." target="_blank" rel="noopener noreferrer">https://www.umeng.com/page/policy.</a> We do not provide scan results, device names or network information to the analytics SDK.</p>
+</section>
+<section>
+<h2>4. Permissions</h2>
+<p>We request permissions only when you actually use the corresponding feature. You can turn permissions off in system settings at any time, though related features may stop working.</p>
+<ul><li>Network and local network permissions: used to discover devices on the same local network, probe ports and update rules.</li><li>Location, Bluetooth and nearby devices permissions: used for Wi-Fi scanning, Bluetooth device discovery and near-field direction finding. Some Android versions require location services to be on before scan results are returned.</li><li>Notifications and foreground service permissions: used to keep scans or continuous monitoring running and show progress.</li><li>Storage permission (Android 10 only): used to save scan data on the device.</li><li>Advertising and analytics SDKs may merge network state and Wi-Fi state permissions for ad loading, anti-fraud and analytics reporting. We do not provide scan results to these SDKs.</li></ul>
+</section>
+<section>
+<h2>5. Retention, sharing and security</h2>
+<p>Scan results, settings and usage ledgers are stored in the App’s private storage. The credit ledger copy is kept in the App’s external storage on the device for recovery after app data is cleared; uninstalling the App deletes that copy.</p>
+<p>Advertising and analytics information is processed by the relevant third-party SDKs under their own privacy policies. We do not sell or rent your personal information, and we do not provide scan results to advertising or analytics SDKs.</p>
+<p>We take reasonable technical measures to reduce unauthorised access, but no local storage can be guaranteed to be absolutely secure.</p>
+</section>
+<section>
+<h2>6. Your rights</h2>
+<p>You can view remaining credits in the App, clear scan history in Settings, and view this policy in Settings &gt; About.</p>
+<p>You can withdraw your consent to the advertising and analytics SDKs and delete data stored on your device at any time by clearing the App’s data in system settings or uninstalling the App. After withdrawal, we will not collect new information through those SDKs; information already processed under this policy will be handled under applicable law and the relevant SDK rules.</p>
+<p>If you have questions about this policy or wish to exercise your rights, contact us using the details below.</p>
+</section>
+<section>
+<h2>7. Minors</h2>
+<p>The App is not offered as a standalone service to minors. Minors should use it with the consent and guidance of a guardian.</p>
+</section>
+<section>
+<h2>8. Updates and contact</h2>
+<p>We may update this policy when features or legal requirements change. Updated versions will be shown in the App and on this page with their updated and effective dates.</p>
+<p>Developer: Beijing Fenghong Technology Co., Ltd. Contact: support@fenghongtech.cn.</p>
+</section>
+</body>
+</html>

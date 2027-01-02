@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LanNear App Third-Party SDK List</title>
+<meta name="lannear-doc" content="third_party_sdk_en">
+<meta name="lannear-version" content="2027.01">
+<meta name="lannear-updated" content="2027-01-02">
+<meta name="lannear-effective" content="2027-01-02">
+<meta name="robots" content="noindex">
+<style>
+:root { color-scheme: light dark; --bg: #f8fbff; --surface: #ffffff; --fg: #0f2530; --muted: #5a7280; --border: #dbe7ee; --accent: #0ea5e9; --table-head: #eef7fc; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b141a; --surface: #101c24; --fg: #e6f1f6; --muted: #9fb3bd; --border: #20323b; --accent: #38bdf8; --table-head: #14232c; }
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--fg); }
+body {
+  margin: 0;
+  padding: 20px 20px calc(32px + env(safe-area-inset-bottom));
+  font-family: -apple-system, "Noto Sans CJK SC", "Source Han Sans SC", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-text-size-adjust: 100%;
+  word-break: break-word;
+}
+header { padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 22px; }
+h1, h2 { line-height: 1.4; }
+h1 { font-size: 24px; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 1.7em 0 .5em; }
+h2:first-of-type { margin-top: 0; }
+.docmeta { margin: 0; color: var(--muted); font-size: 12.5px; }
+p { margin: .65em 0; }
+ul { padding-left: 1.35em; margin: .65em 0; }
+li { margin: .4em 0; }
+a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+.intro { color: var(--muted); }
+.table-wrap { width: 100%; overflow-x: auto; margin: 14px 0; border: 1px solid var(--border); border-radius: 10px; }
+table { width: 100%; min-width: 660px; border-collapse: collapse; font-size: 13.5px; line-height: 1.65; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+th { background: var(--table-head); color: var(--muted); font-weight: 600; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+@media (max-width: 640px) {
+  .table-wrap { overflow: visible; border: 0; border-radius: 0; }
+  table { display: block; min-width: 0; border-collapse: separate; }
+  thead { display: none; }
+  tbody, tr, td { display: block; width: 100%; }
+  tr { margin-bottom: 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); overflow: hidden; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+  td:last-child { border-bottom: 0; }
+  td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
+}
+</style>
+</head>
+<body>
+<!-- Generated from MobileScanner-WEB/src/content/legal/app-*.ts. Do not edit by hand. -->
+<header>
+<h1>LanNear App Third-Party SDK List</h1>
+<p class="docmeta">Version 2027.01 · Last updated 2027-01-02 · Effective 2027-01-02</p>
+</header>
+<p class="intro">To provide advertising, anonymous usage analytics and crash analysis, the App integrates the following third-party SDKs. All third-party SDKs are initialised only after you accept the App Privacy Policy; before consent, we only perform a pre-initialisation that does not collect data.</p>
+<p class="intro">Each SDK processes information under its own privacy policy.</p>
+<section>
+<h2>1. Advertising SDKs</h2>
+<div class="table-wrap"><table><thead><tr><th>SDK</th><th>Provider</th><th>Purpose</th><th>Information that may be collected</th><th>Privacy policy</th></tr></thead><tbody><tr><td data-label="SDK">Pangle</td><td data-label="Provider">Beijing ByteDance Engine Network Technology Co., Ltd.</td><td data-label="Purpose">Splash and rewarded video ads</td><td data-label="Information that may be collected">Device identifiers (such as Android ID, advertising identifiers or alternatives), device model and system information, network information, app information, ad impression and click records</td><td data-label="Privacy policy"><a href="https://www.csjplatform.com/privacy" target="_blank" rel="noopener noreferrer">https://www.csjplatform.com/privacy</a></td></tr><tr><td data-label="SDK">GDT / Youlianghui</td><td data-label="Provider">Shenzhen Tencent Computer System Co., Ltd.</td><td data-label="Purpose">Splash and rewarded video ads</td><td data-label="Information that may be collected">Device identifiers, device and system information, network information, app information, ad impression and click records</td><td data-label="Privacy policy"><a href="https://www.tencent.com/en-us/privacy-policy.html" target="_blank" rel="noopener noreferrer">https://www.tencent.com/en-us/privacy-policy.html</a></td></tr></tbody></table></div>
+</section>
+<section>
+<h2>2. Analytics and crash reporting SDKs</h2>
+<div class="table-wrap"><table><thead><tr><th>SDK</th><th>Provider</th><th>Purpose</th><th>Information that may be collected</th><th>Privacy policy</th></tr></thead><tbody><tr><td data-label="SDK">U-App (analytics) 9.9.10</td><td data-label="Provider">Umeng+ (Umeng)</td><td data-label="Purpose">Understand device compatibility and feature usage</td><td data-label="Information that may be collected">Device model, system version, feature usage statistics</td><td data-label="Privacy policy"><a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr><tr><td data-label="SDK">U-APM (crash and performance) 2.1.0</td><td data-label="Provider">Umeng+ (Umeng)</td><td data-label="Purpose">Identify and fix stability issues</td><td data-label="Information that may be collected">Java and native crash information, ANR information</td><td data-label="Privacy policy"><a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr><tr><td data-label="SDK">U-APM support library (asms) 1.8.7.2</td><td data-label="Provider">Umeng+ (Umeng)</td><td data-label="Purpose">Provides base capability for the components above</td><td data-label="Information that may be collected">Provides base support for the analytics and crash analysis above</td><td data-label="Privacy policy"><a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr></tbody></table></div>
+</section>
+<section>
+<h2>3. Notes</h2>
+<ul><li>The Umeng SDK performs a pre-initialisation at app startup that does not collect data; actual collection starts only after you accept the App Privacy Policy.</li><li>U-APM currently collects only Java crashes, native crashes and ANR information; launch time, page, network, memory, jank and other performance collection are disabled.</li><li>We do not provide scan results, device names or network information to the third-party SDKs above.</li><li>For questions about third-party SDK processing, contact support@fenghongtech.cn.</li></ul>
+</section>
+</body>
+</html>

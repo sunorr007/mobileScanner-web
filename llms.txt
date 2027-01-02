@@ -1,0 +1,55 @@
+# 邻网 LanNear
+
+> 一款 Android 工具：查看当前局域网和身边的无线设备，每个标签都附带依据。
+> An Android tool for seeing what is on your local network and which wireless devices are nearby, with evidence for every label.
+
+Official site: https://lannear.fenghongtech.cn/zh/
+English: https://lannear.fenghongtech.cn/en/
+Download: https://lannear.fenghongtech.cn/zh/download/ / https://lannear.fenghongtech.cn/en/download/
+Contact: support@fenghongtech.cn
+
+## 产品事实 / Product facts
+- App: 邻网 LanNear (com.bjfhkj.mobilescanner), Android 10+
+- Built-in fingerprint library: 26129 clues in 14 packs (bundled with the app).
+- Latest release: v1.0.0 (2027-01-02)
+
+## 页面 / Pages
+- [邻网 LanNear — 先看清，再安心](https://lannear.fenghongtech.cn/zh/): 入住前先查一查：同网有没有摄像头与陌生设备，身边有哪些蓝牙与 Wi-Fi 信号，再用磁场探测贴近表面做一次辅助排查。
+- [LanNear — Look closer. Rest easier.](https://lannear.fenghongtech.cn/en/): See which cameras and devices share a room’s Wi-Fi, find nearby Bluetooth and Wi-Fi signals, and use the magnetometer as a close-range clue before you settle in.
+- [功能：网络扫描、近场发现与磁场探测](https://lannear.fenghongtech.cn/zh/features/): 网络扫描与证据化识别、近场发现与走动定位、磁场探测与明确的边界说明。
+- [Features: network scan, near-field discovery and magnetic field](https://lannear.fenghongtech.cn/en/features/): What the network scan identifies, how near-field discovery and radar positioning work, and what the magnetic field tool can and cannot tell you.
+- [使用指南：酒店、家庭与寻找设备三个场景](https://lannear.fenghongtech.cn/zh/guide/): 从入住酒店民宿、家庭网络体检到寻找身边设备，手把手说明邻网怎么用、权限为什么需要、结果该怎么读。
+- [How to use LanNear: hotel room, home network and nearby device](https://lannear.fenghongtech.cn/en/guide/): Step-by-step instructions for checking a hotel or rental room, reviewing your home network, and locating a nearby wireless device.
+- [隐私与边界 — 邻网能做什么、不能做什么](https://lannear.fenghongtech.cn/zh/trust/): 不注册、不尝试密码、不扫描公网。了解邻网能查什么、不会承诺什么，以及识别依据与置信度如何工作。
+- [Privacy and boundaries: what LanNear can and cannot do](https://lannear.fenghongtech.cn/en/trust/): No account, no password attempts, no public-internet scanning. What LanNear checks, what it does not promise, and how identification evidence works.
+- [下载邻网 LanNear Android 版](https://lannear.fenghongtech.cn/zh/download/): 下载官方签名的邻网 Android 安装包，公布版本、体积与 SHA-256；支持 Android 10 及以上。
+- [Download LanNear for Android](https://lannear.fenghongtech.cn/en/download/): Download the official LanNear Android APK. The page lists the version, size and SHA-256 checksum. Requires Android 10 or later.
+- [关于邻网：查看自己 Wi-Fi 里的设备](https://lannear.fenghongtech.cn/zh/about/): 邻网为什么存在、背后的原则，以及开发它的团队。
+- [About LanNear: a local network scanner for your own Wi-Fi](https://lannear.fenghongtech.cn/en/about/): Why LanNear exists, the principles behind it, and the company that builds it.
+- [网站隐私政策](https://lannear.fenghongtech.cn/zh/legal/privacy/): 邻网官网如何处理信息：无账号、无表单、可选的无 Cookie 访问统计。
+- [Website Privacy Policy](https://lannear.fenghongtech.cn/en/legal/privacy/): How the LanNear website handles information: no accounts, no forms, optional cookieless analytics.
+- [用户协议](https://lannear.fenghongtech.cn/zh/legal/terms/): 使用邻网官网及下载 Android 应用的相关条款。
+- [Terms of Use](https://lannear.fenghongtech.cn/en/legal/terms/): Terms for using the LanNear website and downloading the Android app.
+- [App 隐私政策](https://lannear.fenghongtech.cn/zh/legal/app-privacy/): 邻网 Android 应用如何处理信息、申请权限，以及广告与友盟统计 SDK 的说明。
+- [App Privacy Policy](https://lannear.fenghongtech.cn/en/legal/app-privacy/): How the LanNear Android app processes information, permissions, advertising and Umeng analytics SDKs.
+- [App 用户协议](https://lannear.fenghongtech.cn/zh/legal/app-terms/): 下载、安装和使用邻网 Android 应用的服务条款。
+- [App Terms of Use](https://lannear.fenghongtech.cn/en/legal/app-terms/): Terms for downloading, installing and using the LanNear Android app.
+- [App 第三方 SDK 列表](https://lannear.fenghongtech.cn/zh/legal/third-party-sdk/): 邻网 Android 应用集成的广告、统计与崩溃分析 SDK 清单。
+- [App Third-Party SDK List](https://lannear.fenghongtech.cn/en/legal/third-party-sdk/): Advertising, analytics and crash reporting SDKs integrated in the LanNear Android app.
+
+## 产品矩阵 / Related products
+- [伴宠居 Banchongju](https://www.fenghongtech.cn/)：同城宠物互助平台 — 宠物寄养、上门喂猫、上门遛狗 / Neighborhood pet care
+- [ClickTap 轻点点](https://clicktap.fenghongtech.cn/zh/) · [English](https://clicktap.fenghongtech.cn/en/)：Android 自动点击器 — 无障碍手势录制与定时任务 / Android auto clicker
+- [ClearDeck 御流](https://cleardeck.fenghongtech.cn/zh/) · [English](https://cleardeck.fenghongtech.cn/en/)：Android 广告与跟踪拦截 — 本地 VPN 防火墙，免 root / Android ad & tracker blocker
+- [FamilyGM](https://familygm.fenghongtech.cn/) · [English](https://familygm.fenghongtech.cn/en/)：街机与红白机模拟器 — 经典游戏 ROM 下载与离线游玩 / Arcade & NES emulator
+- [戏精闹钟 Wake Loop](https://wakeloop.fenghongtech.cn/zh/) · [English](https://wakeloop.fenghongtech.cn/en/)：关不掉的闹钟 — 扫码、走路、做题才能停 / Anti-snooze alarm
+
+## 公司 / Company
+- Operator: 北京烽鸿科技有限责任公司（Beijing Fenghong Technology Co., Ltd.）
+- Company site: https://www.fenghongtech.cn/about/
+
+## 边界 / Boundaries
+- Local network only; no public-internet scanning, no password attempts, no exploits.
+- Does not promise to find every hidden camera; the magnetometer cannot identify a specific camera.
+- Scan results stay on the phone; no account and no cloud sync.
+

@@ -1,0 +1,13 @@
+{
+  "name": "邻网 LanNear",
+  "short_name": "邻网",
+  "description": "入住前先看清周围：局域网设备与摄像头发现、近场发现与磁场探测。",
+  "start_url": "/zh/",
+  "display": "standalone",
+  "background_color": "#f8fbff",
+  "theme_color": "#0f2530",
+  "icons": [
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

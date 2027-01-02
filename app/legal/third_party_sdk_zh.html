@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>邻网 App 第三方 SDK 列表</title>
+<meta name="lannear-doc" content="third_party_sdk_zh">
+<meta name="lannear-version" content="2027.01">
+<meta name="lannear-updated" content="2027-01-02">
+<meta name="lannear-effective" content="2027-01-02">
+<meta name="robots" content="noindex">
+<style>
+:root { color-scheme: light dark; --bg: #f8fbff; --surface: #ffffff; --fg: #0f2530; --muted: #5a7280; --border: #dbe7ee; --accent: #0ea5e9; --table-head: #eef7fc; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b141a; --surface: #101c24; --fg: #e6f1f6; --muted: #9fb3bd; --border: #20323b; --accent: #38bdf8; --table-head: #14232c; }
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--fg); }
+body {
+  margin: 0;
+  padding: 20px 20px calc(32px + env(safe-area-inset-bottom));
+  font-family: -apple-system, "Noto Sans CJK SC", "Source Han Sans SC", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-text-size-adjust: 100%;
+  word-break: break-word;
+}
+header { padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 22px; }
+h1, h2 { line-height: 1.4; }
+h1 { font-size: 24px; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 1.7em 0 .5em; }
+h2:first-of-type { margin-top: 0; }
+.docmeta { margin: 0; color: var(--muted); font-size: 12.5px; }
+p { margin: .65em 0; }
+ul { padding-left: 1.35em; margin: .65em 0; }
+li { margin: .4em 0; }
+a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+.intro { color: var(--muted); }
+.table-wrap { width: 100%; overflow-x: auto; margin: 14px 0; border: 1px solid var(--border); border-radius: 10px; }
+table { width: 100%; min-width: 660px; border-collapse: collapse; font-size: 13.5px; line-height: 1.65; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+th { background: var(--table-head); color: var(--muted); font-weight: 600; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+@media (max-width: 640px) {
+  .table-wrap { overflow: visible; border: 0; border-radius: 0; }
+  table { display: block; min-width: 0; border-collapse: separate; }
+  thead { display: none; }
+  tbody, tr, td { display: block; width: 100%; }
+  tr { margin-bottom: 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); overflow: hidden; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+  td:last-child { border-bottom: 0; }
+  td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
+}
+</style>
+</head>
+<body>
+<!-- Generated from MobileScanner-WEB/src/content/legal/app-*.ts. Do not edit by hand. -->
+<header>
+<h1>邻网 App 第三方 SDK 列表</h1>
+<p class="docmeta">版本 2027.01 · 更新日期 2027-01-02 · 生效日期 2027-01-02</p>
+</header>
+<p class="intro">为了让邻网正常提供广告展示、匿名使用统计与崩溃分析功能，本应用集成以下第三方 SDK。所有第三方 SDK 均仅在你同意《App 隐私政策》后初始化；在同意前，我们只进行不采集信息的预初始化。</p>
+<p class="intro">各 SDK 的具体处理规则以其官方隐私政策为准。</p>
+<section>
+<h2>一、广告 SDK</h2>
+<div class="table-wrap"><table><thead><tr><th>SDK</th><th>提供方</th><th>使用目的</th><th>可能收集的信息</th><th>隐私政策</th></tr></thead><tbody><tr><td data-label="SDK">穿山甲</td><td data-label="提供方">北京巨量引擎网络技术有限公司</td><td data-label="使用目的">开屏广告、激励视频广告</td><td data-label="可能收集的信息">设备标识符（如 Android ID、广告标识符或其替代标识）、设备型号与系统信息、网络信息、应用信息、广告展示与点击记录</td><td data-label="隐私政策"><a href="https://www.csjplatform.com/privacy" target="_blank" rel="noopener noreferrer">https://www.csjplatform.com/privacy</a></td></tr><tr><td data-label="SDK">优量汇</td><td data-label="提供方">深圳市腾讯计算机系统有限公司</td><td data-label="使用目的">开屏广告、激励视频广告</td><td data-label="可能收集的信息">设备标识符、设备与系统信息、网络信息、应用信息、广告展示与点击记录</td><td data-label="隐私政策"><a href="https://www.tencent.com/zh-cn/privacy-policy.html" target="_blank" rel="noopener noreferrer">https://www.tencent.com/zh-cn/privacy-policy.html</a></td></tr></tbody></table></div>
+</section>
+<section>
+<h2>二、统计与崩溃分析 SDK</h2>
+<div class="table-wrap"><table><thead><tr><th>SDK</th><th>提供方</th><th>使用目的</th><th>可能收集的信息</th><th>隐私政策</th></tr></thead><tbody><tr><td data-label="SDK">U-App（统计）9.9.10</td><td data-label="提供方">友盟+（Umeng）</td><td data-label="使用目的">了解设备兼容性与功能使用情况</td><td data-label="可能收集的信息">设备型号、系统版本、功能使用统计</td><td data-label="隐私政策"><a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr><tr><td data-label="SDK">U-APM（崩溃与性能）2.1.0</td><td data-label="提供方">友盟+（Umeng）</td><td data-label="使用目的">发现并修复稳定性问题</td><td data-label="可能收集的信息">Java 与 Native 崩溃信息、ANR 信息</td><td data-label="隐私政策"><a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr><tr><td data-label="SDK">U-APM 依赖库（asms）1.8.7.2</td><td data-label="提供方">友盟+（Umeng）</td><td data-label="使用目的">为上述组件提供基础能力</td><td data-label="可能收集的信息">为上述统计与崩溃分析提供基础支持</td><td data-label="隐私政策"><a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr></tbody></table></div>
+</section>
+<section>
+<h2>三、说明</h2>
+<ul><li>友盟 SDK 在本应用启动时执行不采集数据的预初始化；只有在用户同意《App 隐私政策》后，我们才会启动正式采集。</li><li>U-APM 当前仅启用 Java 崩溃、Native 崩溃与 ANR 采集，不启用启动耗时、页面、网络、内存、卡顿等性能采集。</li><li>我们不会把扫描结果、设备名称或网络信息提供给上述第三方 SDK。</li><li>如对第三方 SDK 的信息处理有疑问，可通过 support@fenghongtech.cn 与我们联系。</li></ul>
+</section>
+</body>
+</html>

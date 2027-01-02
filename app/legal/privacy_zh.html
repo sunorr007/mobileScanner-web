@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>邻网 App 隐私政策</title>
+<meta name="lannear-doc" content="privacy_zh">
+<meta name="lannear-version" content="2027.01">
+<meta name="lannear-updated" content="2027-01-02">
+<meta name="lannear-effective" content="2027-01-02">
+<meta name="robots" content="noindex">
+<style>
+:root { color-scheme: light dark; --bg: #f8fbff; --surface: #ffffff; --fg: #0f2530; --muted: #5a7280; --border: #dbe7ee; --accent: #0ea5e9; --table-head: #eef7fc; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b141a; --surface: #101c24; --fg: #e6f1f6; --muted: #9fb3bd; --border: #20323b; --accent: #38bdf8; --table-head: #14232c; }
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--fg); }
+body {
+  margin: 0;
+  padding: 20px 20px calc(32px + env(safe-area-inset-bottom));
+  font-family: -apple-system, "Noto Sans CJK SC", "Source Han Sans SC", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-text-size-adjust: 100%;
+  word-break: break-word;
+}
+header { padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 22px; }
+h1, h2 { line-height: 1.4; }
+h1 { font-size: 24px; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 1.7em 0 .5em; }
+h2:first-of-type { margin-top: 0; }
+.docmeta { margin: 0; color: var(--muted); font-size: 12.5px; }
+p { margin: .65em 0; }
+ul { padding-left: 1.35em; margin: .65em 0; }
+li { margin: .4em 0; }
+a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+.intro { color: var(--muted); }
+.table-wrap { width: 100%; overflow-x: auto; margin: 14px 0; border: 1px solid var(--border); border-radius: 10px; }
+table { width: 100%; min-width: 660px; border-collapse: collapse; font-size: 13.5px; line-height: 1.65; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+th { background: var(--table-head); color: var(--muted); font-weight: 600; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+@media (max-width: 640px) {
+  .table-wrap { overflow: visible; border: 0; border-radius: 0; }
+  table { display: block; min-width: 0; border-collapse: separate; }
+  thead { display: none; }
+  tbody, tr, td { display: block; width: 100%; }
+  tr { margin-bottom: 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); overflow: hidden; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+  td:last-child { border-bottom: 0; }
+  td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
+}
+</style>
+</head>
+<body>
+<!-- Generated from MobileScanner-WEB/src/content/legal/app-*.ts. Do not edit by hand. -->
+<header>
+<h1>邻网 App 隐私政策</h1>
+<p class="docmeta">版本 2027.01 · 更新日期 2027-01-02 · 生效日期 2027-01-02</p>
+</header>
+<p class="intro">本政策适用于「邻网」Android 应用（以下简称“本应用”），说明我们在你使用本应用时如何处理与你有关的信息，以及你享有的权利。请在使用前仔细阅读。</p>
+<p class="intro">首次启动时，我们会展示隐私提示并请你确认。广告与统计 SDK 仅在你点击同意后初始化；同意后，本应用默认启用匿名使用与崩溃统计。你可以在「设置 &gt; 关于」中随时查看本政策。</p>
+<section>
+<h2>一、我们在本地处理的信息</h2>
+<p>1. 扫描与发现结果：你主动发起网络扫描、近场发现或发现位置时，本应用会在本机处理网络设备信息、信号强度、屏幕朝向和计步数据，用于展示设备列表、判断设备类型和估算相对位置。这些结果默认只保存在你的手机上，不会由我们上传到服务器。</p>
+<p>2. 设置与凭据：你设置的扫描选项、网关用户名和密码、近场选项保存在本机应用私有目录中，仅用于提供对应功能。</p>
+<p>3. 使用次数：为向你展示剩余次数并避免清除应用数据后次数被重置，本应用会在本机保存次数余额、初始赠送记录和使用记录，并在本机应用外部存储保存一份副本；同时尝试通过 Android 系统自动备份保存这一份次数数据。自动备份由系统控制，我们不运营保存这些数据的服务器。</p>
+</section>
+<section>
+<h2>二、广告服务</h2>
+<p>本应用包含开屏广告和激励视频广告。只有在你在隐私提示中点击「同意并继续」后，我们才会初始化广告服务。广告由以下第三方广告 SDK 提供：</p>
+<ul><li>穿山甲（北京巨量引擎网络技术有限公司）：用于开屏广告和激励视频广告。可能收集设备标识符（如 Android ID、广告标识符或其替代标识）、设备型号与系统信息、网络信息、应用信息、广告展示与点击记录，用于广告投放、频次控制、反作弊和效果统计。</li><li>优量汇（深圳市腾讯计算机系统有限公司）：用于开屏广告和激励视频广告。可能收集设备标识符、设备与系统信息、网络信息、应用信息、广告展示与点击记录，用于广告投放、频次控制、反作弊和效果统计。</li></ul>
+</section>
+<section>
+<h2>三、匿名使用与崩溃统计</h2>
+<p>同意本政策后，本应用默认启用友盟+（Umeng）的移动统计 U-App（9.9.10）与应用性能监控 U-APM（2.1.0）。友盟 SDK 在本应用启动时执行不采集数据的预初始化；只有在用户同意本政策后，我们才会启动正式采集。</p>
+<p>U-App 用于了解设备兼容性与功能使用情况，可能处理设备型号、系统版本和功能使用统计；U-APM 当前仅启用 Java 崩溃、Native 崩溃与 ANR 采集，用于发现并修复稳定性问题，不启用启动耗时、页面、网络、内存、卡顿等性能采集。</p>
+<p>上述信息由友盟+ 受我们委托处理，其隐私政策见 <a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener noreferrer">https://www.umeng.com/page/policy</a> 。我们不会把扫描结果、设备名称或网络信息提供给统计 SDK。</p>
+</section>
+<section>
+<h2>四、权限说明</h2>
+<p>我们只会在你实际使用对应功能时请求所需权限，你可以随时在系统设置中关闭权限，但相关功能可能无法使用。</p>
+<ul><li>网络与局域网权限：用于发现同一局域网内的设备、进行端口探测和规则更新。</li><li>位置、蓝牙与附近设备权限：用于 Wi‑Fi 扫描、蓝牙设备发现和近场测向；部分系统要求开启定位服务才能返回扫描结果。</li><li>通知与前台服务权限：用于在扫描或连续监测期间保持任务运行并显示进度。</li><li>存储权限（仅 Android 10）：用于在本机保存扫描数据。</li><li>广告与统计 SDK 可能合并网络状态、Wi‑Fi 状态等权限，用于广告加载、反作弊与统计上报；我们不会把扫描结果提供给这些 SDK。</li></ul>
+</section>
+<section>
+<h2>五、信息的保存、共享与保护</h2>
+<p>扫描结果、设置和次数账本保存在本机应用私有目录，次数账本副本会保存在本机应用外部存储并用于清除应用数据后的恢复；卸载应用会删除该副本。</p>
+<p>广告与统计信息由相应第三方 SDK 按其隐私政策处理。我们不会出售、出租你的个人信息，也不会将扫描结果提供给广告或统计 SDK。</p>
+<p>我们会采取合理的技术措施减少未授权访问；但任何本地存储都不能保证绝对安全。</p>
+</section>
+<section>
+<h2>六、你的权利</h2>
+<p>你可以在应用内查看剩余次数、在「设置」中清除扫描历史，并在「设置 &gt; 关于」中查看本政策。</p>
+<p>你可以随时通过系统设置清除本应用数据或卸载本应用，以撤回对广告与统计 SDK 的同意并删除本机保存的数据。撤回同意后，我们不会再通过广告与统计 SDK 收集新的信息；此前已按本政策处理的信息，按适用法律及相应 SDK 规则处理。</p>
+<p>如对本政策有疑问或需要行使相关权利，可通过下方联系方式与我们联系。</p>
+</section>
+<section>
+<h2>七、未成年人</h2>
+<p>本应用不面向未成年人单独提供服务。未成年人应在监护人同意和指导下使用。</p>
+</section>
+<section>
+<h2>八、政策更新与联系我们</h2>
+<p>我们可能会根据功能或法规变化更新本政策，更新后会在应用内及本页面展示，并标明更新日期与生效日期。</p>
+<p>开发者：北京烽鸿科技有限责任公司；联系邮箱：support@fenghongtech.cn。</p>
+</section>
+</body>
+</html>
